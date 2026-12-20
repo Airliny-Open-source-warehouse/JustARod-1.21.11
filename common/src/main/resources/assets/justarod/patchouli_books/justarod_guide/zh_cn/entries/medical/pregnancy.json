@@ -1,0 +1,28 @@
+{
+  "name": "怀孕与生育",
+  "category": "justarod:medical",
+  "icon": "justarod:uterus",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:uterus",
+      "text": "$(item)子宫$() —— 孕育生命的器官，也是可以食用的……高蛋白食材？（营养值 6）$(br2)通过手术可以安装或摘除，安装后才能怀孕哦。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:sperm_retrieval_device",
+      "text": "$(item)取精器$()（保质期 5 分钟）与 $(item)冰冻取精器$()（保质期 $(#FF69B4)30 分钟$()）—— 采集并保存样本供人工授精使用。冰冻款在采集、注入或饮用时会附带 10 秒寒冷减速与挖掘疲劳~"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:abortion_pill",
+      "text": "$(item)堕胎药$() —— 终止妊娠的药物，孕晚期（7 个游戏日以上）使用会有额外风险。$(br2)$4请慎重做出每一个决定。$()"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:cloner_device",
+      "text": "$(item)克隆器$() 与 $(item)孤雌生殖催化剂$() —— 不需要另一半也能孕育后代！克隆器可打上$(l:medical/enchantments)精细$()附魔提高成功率（每级 +20%，5 级必成）；孤雌催化剂可打上$(l:medical/enchantments)减数分裂$()附魔为后代引入随机属性变异！"
+    }
+  ]
+}

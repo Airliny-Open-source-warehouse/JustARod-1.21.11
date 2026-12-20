@@ -1,0 +1,36 @@
+{
+  "name": "Electric Rods",
+  "category": "justarod:rods",
+  "icon": "justarod:advanced_electric_rod",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(#FF69B4)Electric ones don't need manual work$()... much less tiring.$(br2)Electric rods support both $(item)Fabric TeamReborn Energy$() and $(item)NeoForge FE$(), and can be fast-charged inside this mod's $(l:maggot/energy_cell)Bio-Gel Energy Cell$()!$(br2)Remaining charge shows in the tooltip (1k / 1M); hold in your offhand to run~"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:basic_electric_rod",
+      "text": "$(item)Basic Electric Rod$() — a very basic electric rod, but it seems to leak electricity.$(br2)Crafting one only takes a bit of redstone skill~"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:advanced_electric_rod",
+      "text": "$(item)Advanced Electric Rod$() supports multiple modes:$(li)$(thing)Normal$() — by the book$(li)$(thing)Zako$() — zako~ zako~♡$(li)$(thing)Quick$() — vibrations maxed$(li)$(thing)Fly$() — straight into the clouds"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:industrial_electric_rod",
+      "text": "$(item)Industrial Electric Rod$() — the all-out final form! Holds up to $(#FF69B4)10M FE$() with Normal (30/t), Quick (60/t) and Fly (100/t) ultra-speed modes.$(br2)Use lube first, or 100/t will literally launch you into the air, meow!"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:remote_control",
+      "text": "$(#FF69B4)Shift + Right Click$() cycles an electric rod's mode.$(br2)Bind a $(item)Remote Control$() by $(#FF69B4)right-clicking it with a multi-mode rod in inventory$() (or sneak-using with the rod in offhand). Right-click switches matching offhand rods within 10 blocks; sneak-use cycles the preset mode."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "justarod:remote_control"
+    }
+  ]
+}

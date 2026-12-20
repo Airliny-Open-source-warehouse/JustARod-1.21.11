@@ -1,0 +1,28 @@
+{
+  "name": "实用工具",
+  "category": "justarod:misc",
+  "icon": "justarod:xp_gun",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:xp_gun",
+      "text": "$(item)经验枪$() —— «嗯~啊~出来了...»$(br2)每射击一次消耗 5 点经验，散射出 5 颗经验球。谁说经验只能自己攒？"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:retriever",
+      "text": "$(item)取物器$() —— «取出来，再插回去»。对体内有末地烛的生物右键可取出（$(#FF69B4)潜行右键空气$()可从自己体内取出）。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:insertion_pedestal",
+      "text": "$(item)插入底座$() —— 在背包里与自用型末地烛$(#FF69B4)右键叠放$()（或副手持烛右键）即可装入，对生物右键插入，潜行右键空气可取出。«进不去，怎么想也进不去吧»"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:pantsu_getter",
+      "text": "$(item)蓝白碗获取器$() 与 $(item)蓝白碗$()（胖次）—— 可以从目标身上获取胖次并穿戴的神奇装备链。$(item)纸尿裤$() 也是可穿戴的下装哦~"
+    }
+  ]
+}

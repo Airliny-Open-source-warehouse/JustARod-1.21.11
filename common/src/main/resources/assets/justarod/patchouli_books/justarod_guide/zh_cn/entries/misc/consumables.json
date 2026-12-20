@@ -1,0 +1,42 @@
+{
+  "name": "食物与药剂",
+  "category": "justarod:misc",
+  "icon": "justarod:bremelanotide",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:iced_tea",
+      "text": "$(item)冰红茶$() —— 右键投掷！砸中人的话会播放一段非常羞耻的音效……«劳大，我想你了[哭泣][哭泣]»"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:shenbao",
+      "text": "$(item)肾宝片$() —— 食用后获得长达 5 分钟的力量效果。肾好，身体就好！"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:growth_agent",
+      "text": "$(item)生长剂$() / $(item)反向生长剂$() —— 每次注射让目标体型增减 $(#FF69B4)0.1$()（玩家范围 $(#FF69B4)0.25~4.0$()）。$(br2)玩家体型变化采用平滑萌态物理：移速、跳跃、跨阶、摔落减伤与相机距离都会自适应！缩小到 $(#FF69B4)≤0.65$() 时还能坐上粉白蛔虫娘的胸口喵~"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:rod_agent",
+      "text": "$(item)末地烛药水$() —— 注射给普通生物会赋予长达 $(#FF69B4)3 分钟$()的发情效果；如果注射给$(#FF69B4)猫娘$()，则会直接把她变成一只活体末地烛实体！（同样可用火箭筒发射）"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "justarod:rod_agent"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:bremelanotide",
+      "text": "$(item)C50H68N14O10$()（布美诺肽）—— 注射后使目标陷入长时间的$(#FF69B4)发情$()状态并伴随反胃。化学结构式都给你标在物品上了，专业喵~"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "justarod:mole",
+      "text": "$(item)奇怪的一坨东西$() 与 $(item)大便$() —— 大便可以当成$(thing)骨粉$()催熟作物；虽然两者都能吃但会反胃，且吃大便还有 $(#FF69B4)50%$() 概率感染蛔虫！"
+    }
+  ]
+}

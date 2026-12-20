@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "justarod-tests",
+  "version": "1.0.0",
+  "name": "JustARod slime regression tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "org.cneko.justarod.test.EndRodGunGameTests",
+      "org.cneko.justarod.test.InjectableEndRodGameTests",
+      "org.cneko.justarod.test.SlimeGameTests",
+      "org.cneko.justarod.body.BodyWorldGameTests",
+      "org.cneko.justarod.test.EmpathyDollGameTests",
+      "org.cneko.justarod.test.EndRodTrapGameTests",
+      "org.cneko.justarod.test.PetGameTests",
+      "org.cneko.justarod.test.DisassemblyGameTests",
+      "org.cneko.justarod.test.AscarisGameTests",
+      "org.cneko.justarod.test.MaggotGameTests"
+    ],
+    "fabric-client-gametest": [
+      "org.cneko.justarod.body.PlayerBodyClientGameTests",
+      "org.cneko.justarod.test.AscarisClientGameTests"
+    ]
+  },
+  "depends": {
+    "justarod": "*",
+    "fabric-gametest-api-v1": "*"
+  }
+}
